@@ -2,7 +2,7 @@
 
 ## 1. 프로젝트 wiki
 
-이 Wiki는 프로젝트의 기획 내용, 요구사항 정의, 화면 설계, 기능 구현 현황, 브랜치별 작업 내역을 정리하기 위한 문서 공간이다.
+이 Wiki는 프로젝트의 기획 내용, 요구사항 정의, 화면 설계, **기능 구현 상세**, **브랜치 이슈 관리**를 정리하기 위한 문서 공간이다.
 
 프로젝트의 상세 작업 내역은 GitHub Issue, Pull Request, Commit History와 연결하여 관리한다.
 
@@ -23,8 +23,8 @@
 
 | 문서 | 설명 |
 |---|---|
-| [[05_기능_구현_현황]] | 실제 구현된 기능을 기능 단위로 정리 |
-| [[06_브랜치별_작업_현황]] | feature 브랜치 기준으로 작업 내용, 관련 PR, 관련 이슈 정리 |
+| [[05_기능_구현_상세]] | 기능별 처리 흐름(이슈·task), 코드·API 구현 상세 |
+| [[06_브랜치_이슈_관리]] | feature 브랜치 이슈·task·PR 인덱스 (→ 05 링크) |
 | [[07_PR_커밋_히스토리]] | PR과 커밋 흐름을 기준으로 개발 히스토리 정리 |
 | [[08_데이터_및_파이프라인]] | 데이터 적재, 파이프라인, 검색/RAG/GraphDB 기반 데이터 흐름 정리 |
 | [[09_시스템_아키텍처]] | 프론트엔드, 백엔드, 데이터베이스, 모델 호출 구조 정리 |
@@ -37,14 +37,14 @@ feature 브랜치 단위로 실제 개발 작업을 추적한다.
 
 | 브랜치 / 작업 단위 | 설명 | 연결 이슈 |
 |---|---|---|
-| [`feature_route`](06_브랜치별_작업_현황#feature-route) | 라우팅 관련 기능 작업 | [#26 feature_route](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/26) |
-| [`feature_routine_setting`](06_브랜치별_작업_현황#feature-routine-setting) | 루틴 설정 기능 작업 | [#27 feature_routine_setting](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/27) |
-| [`feature_pcj_rag`](06_브랜치별_작업_현황#feature-pcj-rag) | RAG 및 검색 로직 관련 작업 | [#28 feature_pcj_rag](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/28) |
-| [`feature_yunjung_routine_recommend`](06_브랜치별_작업_현황#feature-routine-recommend) | 루틴 추천 기능 작업 | [#29 feature_yunjung_routine_recommend](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/29) |
-| [`feature_yunjung_routine_recommendation_final`](06_브랜치별_작업_현황#feature-routine-recommend-final) | 루틴 추천 최종 정리 작업 | [#30 feature_yunjung_routine_recommendation_final](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/30) |
-| [`feature_exercise`](06_브랜치별_작업_현황#feature-exercise) | 운동 관련 기능 작업 | [#31 feature_exercise](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/31) |
-| [`feature-kyeongsu-authentication`](06_브랜치별_작업_현황#feature-authentication) | 인증, 회원가입, 로그인, 사용자 검증, 관련 UI/UX 작업 | [#32 feature-kyeongsu-authentication](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/32) |
-| [`feature_pilljoo_graphdb`](06_브랜치별_작업_현황#feature-graphdb) | GraphDB 관련 기능 작업 | [#33 feature_pilljoo_graphdb](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/33) |
+| [`feature_route`](06_브랜치_이슈_관리#feature-route) | 라우팅 관련 기능 작업 | [#26 feature_route](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/26) |
+| [`feature_routine_setting`](06_브랜치_이슈_관리#feature-routine-setting) | 루틴 설정 기능 작업 | [#27 feature_routine_setting](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/27) |
+| [`feature_pcj_rag`](06_브랜치_이슈_관리#feature-pcj-rag) | RAG 및 검색 로직 관련 작업 | [#28 feature_pcj_rag](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/28) |
+| [`feature_yunjung_routine_recommend`](06_브랜치_이슈_관리#feature-routine-recommend) | 루틴 추천 기능 작업 | [#29 feature_yunjung_routine_recommend](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/29) |
+| [`feature_yunjung_routine_recommendation_final`](06_브랜치_이슈_관리#feature-routine-recommend-final) | 루틴 추천 최종 정리 작업 | [#30 feature_yunjung_routine_recommendation_final](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/30) |
+| [`feature_exercise`](06_브랜치_이슈_관리#feature-exercise) | 운동 관련 기능 작업 | [#31 feature_exercise](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/31) |
+| [`feature-kyeongsu-authentication`](06_브랜치_이슈_관리#feature-authentication) | 인증, 회원가입, 로그인, 사용자 검증, 관련 UI/UX 작업 | [#32 feature-kyeongsu-authentication](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/32) |
+| [`feature_pilljoo_graphdb`](06_브랜치_이슈_관리#feature-graphdb) | GraphDB 관련 기능 작업 | [#33 feature_pilljoo_graphdb](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/33) |
 
 ---
 
