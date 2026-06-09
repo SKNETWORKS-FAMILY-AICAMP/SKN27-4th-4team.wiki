@@ -37,14 +37,14 @@ feature 브랜치 단위로 실제 개발 작업을 추적한다.
 
 | 브랜치 / 작업 단위 | 설명 | 연결 이슈 |
 |---|---|---|
-| `feature_route` | 라우팅 관련 기능 작업 | [#26 feature_route](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/26) |
-| `feature_routine_setting` | 루틴 설정 기능 작업 | [#27 feature_routine_setting](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/27) |
-| `feature_pcj_rag` | RAG 및 검색 로직 관련 작업 | [#28 feature_pcj_rag](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/28) |
-| `feature_yunjung_routine_recommend` | 루틴 추천 기능 작업 | [#29 feature_yunjung_routine_recommend](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/29) |
-| `feature_yunjung_routine_recommendation_final` | 루틴 추천 최종 정리 작업 | [#30 feature_yunjung_routine_recommendation_final](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/30) |
-| `feature_exercise` | 운동 관련 기능 작업 | [#31 feature_exercise](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/31) |
-| `feature-kyeongsu-authentication` | 인증, 회원가입, 로그인, 사용자 검증, 관련 UI/UX 작업 | [#32 feature-kyeongsu-authentication](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/32) |
-| `feature_pilljoo_graphdb` | GraphDB 관련 기능 작업 | [#33 feature_pilljoo_graphdb](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/33) |
+| [`feature_route`](06_브랜치별_작업_현황#feature-route) | 라우팅 관련 기능 작업 | [#26 feature_route](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/26) |
+| [`feature_routine_setting`](06_브랜치별_작업_현황#feature-routine-setting) | 루틴 설정 기능 작업 | [#27 feature_routine_setting](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/27) |
+| [`feature_pcj_rag`](06_브랜치별_작업_현황#feature-pcj-rag) | RAG 및 검색 로직 관련 작업 | [#28 feature_pcj_rag](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/28) |
+| [`feature_yunjung_routine_recommend`](06_브랜치별_작업_현황#feature-routine-recommend) | 루틴 추천 기능 작업 | [#29 feature_yunjung_routine_recommend](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/29) |
+| [`feature_yunjung_routine_recommendation_final`](06_브랜치별_작업_현황#feature-routine-recommend-final) | 루틴 추천 최종 정리 작업 | [#30 feature_yunjung_routine_recommendation_final](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/30) |
+| [`feature_exercise`](06_브랜치별_작업_현황#feature-exercise) | 운동 관련 기능 작업 | [#31 feature_exercise](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/31) |
+| [`feature-kyeongsu-authentication`](06_브랜치별_작업_현황#feature-authentication) | 인증, 회원가입, 로그인, 사용자 검증, 관련 UI/UX 작업 | [#32 feature-kyeongsu-authentication](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/32) |
+| [`feature_pilljoo_graphdb`](06_브랜치별_작업_현황#feature-graphdb) | GraphDB 관련 기능 작업 | [#33 feature_pilljoo_graphdb](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN27-4th-4team/issues/33) |
 
 ---
 
